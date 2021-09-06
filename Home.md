@@ -15,3 +15,7 @@ Steps to Create an empty android project
 ![Drag and Drop the XMLs](https://github.com/naveenkumarira/Android-Experiment-One/blob/master/Screenshots/drag_and_drop_the_ui_components.gif)
 
 ![](https://github.com/naveenkumarira/Android-Experiment-One/blob/master/Screenshots/drag_and_drop.gif)
+
+Here is the output:
+
+![Output](https://github.com/naveenkumarira/Android-Experiment-One/blob/master/Screenshots/exp1_output.gif)
